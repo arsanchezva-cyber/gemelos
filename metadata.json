@@ -1,0 +1,6 @@
+{
+  "name": "Gemelo Digital de Calidad del Aire y Calor Urbano (SbN)",
+  "description": "Plataforma interactiva de gemelo digital a microescala, simulador CFD de dispersión de contaminantes e isla de calor, catálogo de Soluciones Basadas en la Naturaleza (SbN) y presentación ejecutiva estratégica con IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
